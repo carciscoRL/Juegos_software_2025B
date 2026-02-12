@@ -1,0 +1,9 @@
+html body{
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: auto auto;
+    padding: 0px;
+    margin: 0px;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
